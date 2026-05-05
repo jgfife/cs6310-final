@@ -1,0 +1,4 @@
+baseline,win,tie,loss
+decision_tree,3,1,1
+naive_bayes,2,3,0
+random_forest,0,1,4
